@@ -6,7 +6,7 @@
 
 > Add paid access to your MCP server in under 10 minutes. Free, open-source, MIT-licensed.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT + No Claude](https://img.shields.io/badge/license-MIT%20%2B%20No%20Claude-yellow.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/iPythoning/mcp-payment-middleware?style=social)](https://github.com/iPythoning/mcp-payment-middleware)
 [![npm version](https://img.shields.io/npm/v/mcp-payment-middleware)](https://www.npmjs.com/package/mcp-payment-middleware)
 
@@ -307,7 +307,7 @@ The payment rails exist. The demand is real. But adding payment to an MCP server
 
 ---
 
-*Built in public by [@iPythoning](https://github.com/iPythoning) | MIT License*
+*Built in public by [@iPythoning](https://github.com/iPythoning) | MIT with No-Claude restriction, see [LICENSE](LICENSE)*
 
 <!-- bmc:end -->
 <p align="center"><a href="https://buymeacoffee.com/dayongfan"><img src="https://img.buymeacoffee.com/button-api/?text=Buy%20me%20a%20coffee&amp;emoji=&amp;slug=dayongfan&amp;button_colour=FFDD00&amp;font_colour=000000&amp;font_family=Cookie&amp;outline_colour=000000&amp;coffee_colour=ffffff" alt="Buy me a coffee"></a></p>
