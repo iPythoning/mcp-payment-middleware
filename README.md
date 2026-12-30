@@ -9,6 +9,8 @@
 [![License: MIT + No Claude](https://img.shields.io/badge/license-MIT%20%2B%20No%20Claude-yellow.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/iPythoning/mcp-payment-middleware?style=social)](https://github.com/iPythoning/mcp-payment-middleware)
 [![npm version](https://img.shields.io/npm/v/mcp-payment-middleware)](https://www.npmjs.com/package/mcp-payment-middleware)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ipythoning-mcp-payment-middleware-421a4ba9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ipythoning-mcp-payment-middleware-421a4ba9)
+
 
 ```bash
 npm install mcp-payment-middleware
